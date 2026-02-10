@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ReelMarket</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <i class="fas fa-film"></i> Reel<span>Market</span>
+        </div>
+
+        <div class="search-container">
+            <select
+                style="background-color: #f3f3f3; border: none; padding: 0 10px; border-right: 1px solid #ccc; height: 100%;">
+                <option>All</option>
+                <option>Electronics</option>
+                <option>Books</option>
+            </select>
+            <input type="text" class="search-input" id="search-input" placeholder="Search ReelMarket">
+            <button class="search-button" id="search-btn">
+                <i class="fas fa-search"></i>
+            </button>
+        </div>
+
+        <nav>
+            <div>
+                <span>Hello, Sign in</span>
+                <span>Account & Lists</span>
+            </div>
+            <div>
+                <span>Returns</span>
+                <span>& Orders</span>
+            </div>
+            <div class="cart-icon">
+                <i class="fas fa-shopping-cart"></i>
+                <span id="cart-count" style="margin-left: 5px; color: #ffeb3b;">0</span>
+            </div>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <!-- Background image or carousel could go here -->
+    </div>
+
+    <main>
+        <div id="products-container" class="products-grid">
+            <!-- Products will be injected here -->
+        </div>
+
+        <!-- Seller Section Mock -->
+        <div class="seller-section">
+            <h2>Sell on ReelMarket</h2>
+            <form id="create-product-form" class="seller-form">
+                <input type="text" id="p-name" placeholder="Product Name" required>
+                <input type="number" id="p-price" placeholder="Price" step="0.01" required>
+                <input type="text" id="p-image" placeholder="Image URL">
+                <select id="p-category">
+                    <option value="General">General</option>
+                    <option value="Electronics">Electronics</option>
+                    <option value="Books">Books</option>
+                    <option value="Fashion">Fashion</option>
+                </select>
+                <textarea id="p-desc" placeholder="Description"></textarea>
+                <button type="submit" class="create-btn">List Product</button>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <div style="background-color: #004c99; color: white; text-align: center; padding: 20px; margin-top: 40px;">
+            <p>&copy; 2024 ReelMarket Project</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
